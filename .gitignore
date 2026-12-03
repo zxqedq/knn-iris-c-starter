@@ -1,0 +1,11 @@
+# 编译产物
+*.exe
+*.o
+*.obj
+*.pdb
+knn_iris
+knn_iris.exe
+# 临时数据
+results.csv
+bar_plot.png
+__pycache__/
